@@ -1,0 +1,6 @@
+/* Transactions.css */
+.tx-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

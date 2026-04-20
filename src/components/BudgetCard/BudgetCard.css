@@ -1,0 +1,72 @@
+/* BudgetCard.css */
+.budget-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.budget-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budget-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.budget-status {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.budget-status.ok {
+  background: rgba(0, 230, 118, 0.1);
+  color: var(--accent-green);
+}
+
+.budget-status.over {
+  background: rgba(255, 83, 112, 0.1);
+  color: var(--accent-red);
+}
+
+.budget-numbers {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.budget-spent {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+.budget-remaining {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-green);
+}
+
+.budget-remaining.over {
+  color: var(--accent-red);
+}
+
+.budget-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.budget-percent {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  text-align: right;
+}

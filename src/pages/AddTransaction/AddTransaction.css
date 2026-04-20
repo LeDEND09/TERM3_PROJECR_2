@@ -1,0 +1,76 @@
+/* AddTransaction.css */
+.add-tx-form-wrap {
+  max-width: 680px;
+}
+
+.add-tx-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Type toggle (income / expense) */
+.type-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.type-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: var(--transition);
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.type-btn input[type="radio"] {
+  display: none;
+}
+
+.type-btn:has(input:checked) {
+  border-color: var(--accent-purple);
+  background: rgba(108, 99, 255, 0.1);
+  color: var(--text-primary);
+}
+
+/* Two-column form grid */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 560px) {
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+/* Recurring checkbox */
+.recurring-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.recurring-check input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--accent-purple);
+  flex-shrink: 0;
+}
+
+.recurring-check:hover {
+  color: var(--text-primary);
+}

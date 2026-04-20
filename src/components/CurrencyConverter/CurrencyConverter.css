@@ -1,0 +1,89 @@
+/* CurrencyConverter.css */
+.currency-converter {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cc-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cc-header h3 {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.cc-icon {
+  color: var(--accent-cyan);
+}
+
+.cc-body {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.cc-body .form-group {
+  flex: 1;
+}
+
+.cc-swap {
+  color: var(--text-muted);
+  padding-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.cc-result {
+  background: rgba(108, 99, 255, 0.06);
+  border: 1px solid rgba(108, 99, 255, 0.15);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cc-converted {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cc-from {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.cc-equals {
+  color: var(--text-muted);
+  font-size: 1.2rem;
+}
+
+.cc-to {
+  font-size: 1.4rem;
+  font-weight: 800;
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cc-rate {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.cc-error {
+  font-size: 0.83rem;
+  color: var(--accent-red);
+}
+
+@media (max-width: 480px) {
+  .cc-body { flex-direction: column; }
+  .cc-swap { display: none; }
+}
